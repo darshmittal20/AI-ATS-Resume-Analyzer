@@ -93,7 +93,7 @@ AI-ATS-Resume-Analyzer/
 
 ### 1. Clone the repository
 
-git clone 
+git clone https://github.com/darshmittal20/AI-ATS-Resume-Analyzer
 
 ### 2. Start the backend
 
